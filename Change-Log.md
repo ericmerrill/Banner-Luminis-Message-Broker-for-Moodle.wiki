@@ -1,96 +1,93 @@
-Since 2.1.0
-
-Changed code to match moodle style guidelines.
-
-Changed storage of raw XML to serialize format instead of print_r
-Fixed possible fetal error with add and drop. Fixed bug that cause skipping of cross lists.
-Fixed error with handeling of course section count calculation.
-Adds lmb instance to courses found without it.
-Added code to process folder on cron.
-Add option to disable % logging for batch operations.
-Logging made more efficient.
-Added tools to process folders and files from the command line. See enrol/lmb/cli.
+### Since 2.1.0
+* Changed code to match moodle style guidelines.
+* Changed storage of raw XML to serialize format instead of print_r
+* Fixed possible fetal error with add and drop. Fixed bug that cause skipping of cross lists.
+* Fixed error with handeling of course section count calculation.
+* Adds lmb instance to courses found without it.
+* Added code to process folder on cron.
+* Add option to disable % logging for batch operations.
+* Logging made more efficient.
+* Added tools to process folders and files from the command line. See enrol/lmb/cli.
 
 
-Since 2.0.5
+### Since 2.0.5
 IMPORTANT!:
-Renamed tables to match Moodle conventions, adding enrol_ to the front of table names:
-lmb_courses    => enrol_lmb_courses
-lmb_people     => enrol_lmb_people
-lmb_enrolments => enrol_lmb_enrolments
-lmb_raw_xml    => enrol_lmb_raw_xml
-lmb_crosslist  => enrol_lmb_crosslists   (NOTE: added 's' to the end also)
-lmb_terms      => enrol_lmb_terms
-lmb_categories => enrol_lmb_categories
+* Renamed tables to match Moodle conventions, adding enrol_ to the front of table names:
+    * lmb_courses    => enrol_lmb_courses
+    * lmb_people     => enrol_lmb_people
+    * lmb_enrolments => enrol_lmb_enrolments
+    * lmb_raw_xml    => enrol_lmb_raw_xml
+    * lmb_crosslist  => enrol_lmb_crosslists   (NOTE: added 's' to the end also)
+    * lmb_terms      => enrol_lmb_terms
+    * lmb_categories => enrol_lmb_categories
 
 If you use any additional scripts that access these tables, they will need to be updated. You can find them
-by using the regular expression: (?<!enrol_)\b(?:OLDNAME) and then replace with the new name for that table.
+by using the regular expression: `(?<!enrol_)\b(?:OLDNAME)` and then replace with the new name for that table.
 
-Removed unused functions - check code compatibility:
-enrol_lmb->lmb_assign_role
-enrol_lmb->lmb_unassign_role
-enrol_lmb->process_enrolment
-enrol_lmb->lmb_assign_role (use lmb_assign_role_log)
-enrol_lmb->lmb_unassign_role (use lmb_unassign_role_log)
+* Removed unused functions - check code compatibility:
 
-enrol_lmb_assign_role_log
-enrol_lmb_unassign_role
-enrol_lmb_unassign_role_log
-enrol_lmb_get_course_contextid
-enrol_lmb_reset_all_term_enrolments renamed to enrol_lmb_retry_term_enrolments
+    * enrol_lmb->lmb_assign_role
+    * enrol_lmb->lmb_unassign_role
+    * enrol_lmb->process_enrolment
+    * enrol_lmb->lmb_assign_role (use lmb_assign_role_log)
+    * enrol_lmb->lmb_unassign_role (use lmb_unassign_role_log)
+    * enrol_lmb_assign_role_log
+    * enrol_lmb_unassign_role
+    * enrol_lmb_unassign_role_log
+    * enrol_lmb_get_course_contextid
+    * enrol_lmb_reset_all_term_enrolments renamed to enrol_lmb_retry_term_enrolments
 
-
-Fixed Version display and link to tools on LMB settings page.
-Fixed error in drop percent calculation for bulk processing.
-Fix get string errors in tools.
-Fix errors in tools breadcrumbs.
-Fix set_url() error on tool pages.
-Fixed context errors on tool pages.
-Enrollment processing during course update does not show creation/update error.
-Set some missing defaults in upgrade.php.
-Fixes to some settings using the incorrect enrol/lmb plugin name. Settings migrated to enrol_lmb.
-Fixed Buisness hours minute fields not working correctly.
-Fixed defaults in various setting items.
-Defaults now shown for ims role mapping.
-Sets new users default country to whatever the sitewide config is.
-Completed prune raw xml in "Prune LMB Tables" tool.
-Decresed insert count on enrolment update.
-Added optional_param to importnow.php to skip filetime check (add ?force=1 to url).
-Added options to skip parsing of different types (person, course, crosslist, enrolments)
-
+* Fixed Version display and link to tools on LMB settings page.
+* Fixed error in drop percent calculation for bulk processing.
+* Fix get string errors in tools.
+* Fix errors in tools breadcrumbs.
+* Fix set_url() error on tool pages.
+* Fixed context errors on tool pages.
+* Enrollment processing during course update does not show creation/update error.
+* Set some missing defaults in upgrade.php.
+* Fixes to some settings using the incorrect enrol/lmb plugin name. Settings migrated to enrol_lmb.
+* Fixed Buisness hours minute fields not working correctly.
+* Fixed defaults in various setting items.
+* Defaults now shown for ims role mapping.
+* Sets new users default country to whatever the sitewide config is.
+* Completed prune raw xml in "Prune LMB Tables" tool.
+* Decresed insert count on enrolment update.
+* Added optional_param to importnow.php to skip filetime check (add ?force=1 to url).
+* Added options to skip parsing of different types (person, course, crosslist, enrolments)
 
 
 
-Since 2.0.1
-Added option to compute number of sections based on course duration.
-Removed make enrollable option - not supported in Moodle 2.
-Use Moodle's internal course creation tool, enrollment methods added based on default settings.
-Now uses new Moodle 2 meta course system and should work properly.
-Fixed problem with auth names throwing errors and not loading and setting pages.
+
+### Since 2.0.1
+* Added option to compute number of sections based on course duration.
+* Removed make enrollable option - not supported in Moodle 2.
+* Use Moodle's internal course creation tool, enrollment methods added based on default settings.
+* Now uses new Moodle 2 meta course system and should work properly.
+* Fixed problem with auth names throwing errors and not loading and setting pages.
 
 
-Since 2.0.0
-Changes of sourcedidsource and dept columns in lmb_categories to char(128) and char(255) respectively.
-Fixes problem could cause failure when included in a new Moodle install.
-Added nickname processing
+### Since 2.0.0
+* Changes of sourcedidsource and dept columns in lmb_categories to char(128) and char(255) respectively.
+* Fixes problem could cause failure when included in a new Moodle install.
+* Added nickname processing
 
 
-Since 2.0.0b1
-Minor fix to email domain limitation
+### Since 2.0.0b1
+* Minor fix to email domain limitation
 
 
-Since 2.0.0a5
-Minor fix to xmlservice file
+### Since 2.0.0a5
+* Minor fix to xmlservice file
 
 
-Since 2.0.0a3
-Fixes to errors when use has no password
-Fixes to errors when use has no email
-Fixes to enrol/unenroll errors
-Tools fixes
-Fix error when no department found
-Fixed error when no username
-Help strings added to config page
+### Since 2.0.0a3
+* Fixes to errors when use has no password
+* Fixes to errors when use has no email
+* Fixes to enrol/unenroll errors
+* Tools fixes
+* Fix error when no department found
+* Fixed error when no username
+* Help strings added to config page
 
 
 Since 2.0.0a2
