@@ -1,3 +1,5 @@
+View [Github Commits](https://github.com/merrill-oakland/Banner-Luminis-Message-Broker-for-Moodle/commits/Release) to see more detailed information.
+
 ### Since 2.1.0
 * Changed code to match moodle style guidelines.
 * Changed storage of raw XML to serialize format instead of print_r
