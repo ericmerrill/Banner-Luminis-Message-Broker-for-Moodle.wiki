@@ -1,6 +1,6 @@
 View [Github Commits](https://github.com/merrill-oakland/Banner-Luminis-Message-Broker-for-Moodle/commits/Release) to see more detailed information.
 
-### Since 2.1.0
+### Release 2.1.1
 * Changed code to match moodle style guidelines.
 * Changed storage of raw XML to serialize format instead of print_r
 * Fixed possible fetal error with add and drop. Fixed bug that cause skipping of cross lists.
