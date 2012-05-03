@@ -90,6 +90,16 @@ by using the regular expression: `(?<!enrol_)\b(?:OLDNAME)` and then replace wit
 * Help strings added to config page
 
 
-Since 2.0.0a2
-No email address now caught
-term sourcedid converted to 128 varchar
+### Since 2.0.0a2
+* No email address now caught
+* term sourcedid converted to 128 varchar
+
+
+### Since 0.8.0
+* Now displays the module version number on the config page.
+* LMB import security can now be applied in the module, instead of needing to modify server settings.
+* New option for setting a course as enrollable or not.
+* LMB Check grace period is now a text field to allow an arbitrary number of minutes.
+* All lang and help files moved into the module directory.
+* Added [TERMNAME] option to course title options, which uses the full name of the term.
+* Tracking categories in a table now. Because of this, a categories can be renamed once they are created.
