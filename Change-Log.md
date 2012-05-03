@@ -12,7 +12,7 @@ View [Github Commits](https://github.com/merrill-oakland/Banner-Luminis-Message-
 * Added tools to process folders and files from the command line. See enrol/lmb/cli.
 
 
-### Since 2.0.5
+### Release 2.1.0
 IMPORTANT!:
 * Renamed tables to match Moodle conventions, adding enrol_ to the front of table names:
     * lmb_courses    => enrol_lmb_courses
@@ -59,8 +59,7 @@ by using the regular expression: `(?<!enrol_)\b(?:OLDNAME)` and then replace wit
 
 
 
-
-### Since 2.0.1
+### Release 2.0.5
 * Added option to compute number of sections based on course duration.
 * Removed make enrollable option - not supported in Moodle 2.
 * Use Moodle's internal course creation tool, enrollment methods added based on default settings.
@@ -68,21 +67,21 @@ by using the regular expression: `(?<!enrol_)\b(?:OLDNAME)` and then replace wit
 * Fixed problem with auth names throwing errors and not loading and setting pages.
 
 
-### Since 2.0.0
+### Release 2.0.1
 * Changes of sourcedidsource and dept columns in lmb_categories to char(128) and char(255) respectively.
 * Fixes problem could cause failure when included in a new Moodle install.
 * Added nickname processing
 
 
-### Since 2.0.0b1
+### Release 2.0.0
 * Minor fix to email domain limitation
 
 
-### Since 2.0.0a5
+### Release 2.0.0b1
 * Minor fix to xmlservice file
 
 
-### Since 2.0.0a3
+### Release 2.0.0a5
 * Fixes to errors when use has no password
 * Fixes to errors when use has no email
 * Fixes to enrol/unenroll errors
@@ -92,7 +91,7 @@ by using the regular expression: `(?<!enrol_)\b(?:OLDNAME)` and then replace wit
 * Help strings added to config page
 
 
-### Since 2.0.0a2
+### Release 2.0.0a3
 * No email address now caught
 * term sourcedid converted to 128 varchar
 
