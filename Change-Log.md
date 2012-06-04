@@ -1,5 +1,13 @@
 View [Github Commits](https://github.com/merrill-oakland/Banner-Luminis-Message-Broker-for-Moodle/commits/Release) to see more detailed information.
 
+### Release 2.1.5
+* Fixed problem where users may be dropped from cross lists when dropped from one member course (CONTRIB-1728).
+* Option to set domain comparison to case-insensitive.
+* Added option to ignore capitalization for email domains. (Thanks to Charles Fulton)
+* Option to disable enrolments instead of deleting them.
+* Tools moved into the settings block hierarchy (Site Administration>Plugins>Enrolments>Banner/Luminis Message Broker>Tools).
+
+
 ### Release 2.1.1
 * Changed code to match moodle style guidelines.
 * Changed storage of raw XML to serialize format instead of print_r
