@@ -1,5 +1,15 @@
 View [Github Commits](https://github.com/merrill-oakland/Banner-Luminis-Message-Broker-for-Moodle/commits/Release) to see more detailed information.
 
+### Release 2.1.7
+* Significant performance increase when processing on large site. Added indexes to common columns.
+* Add option force password, or set it only on user creation.
+* Fix to cron file processing (CONTRIB-3702)
+* Possible problem with crosslist groupings. (CONTRIB-3698)
+* Problem during call process_enrolment_log in enrol_lmb_force_course_to_db. (CONTRIB-3699)
+* Removed calls to print_header (depreciated). (CONTRIB-3701)
+* Fix various missing variable errors. (CONTRIB-3700)
+
+
 ### Release 2.1.6
 * Option to restore old user grades during re-enrollements.
 * Fixed problem where settings may be lost during upgrade from Moodle 1.9.x and below to Moodle 2.x (CONTRIB-3626).
