@@ -1,9 +1,9 @@
 View [Github Commits](https://github.com/merrill-oakland/Banner-Luminis-Message-Broker-for-Moodle/commits/Release) to see more detailed information.
 
 ### Release 2.1.9
-Fix for logging to a file. (Thanks to Charles Fulton - CONTRIB-3941)
-Improve drop for crosslisted courses when crosslist is removed. Rerun XLS Drop Tool.
-Fixed DB error in some crosslist cases.
+* Fix for logging to a file. (Thanks to Charles Fulton - CONTRIB-3941)
+* Improve drop for crosslisted courses when crosslist is removed. Rerun XLS Drop Tool.
+* Fixed DB error in some crosslist cases.
 
 
 ### Release 2.1.8
