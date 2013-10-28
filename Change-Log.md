@@ -1,5 +1,8 @@
 View [Github Commits](https://github.com/merrill-oakland/Banner-Luminis-Message-Broker-for-Moodle/commits/Release) to see more detailed information.
 
+### Release 2.5.3
+* Fix problem where categories were always created hidden with some settings. CONTRIB-4728.
+
 ### Release 2.5.2
 * Fixing problem where clean install couldn't be done in Moodle version before 2.5 - Thanks to MDL-37726.
 * Actually make the list of terms to sort by id number - was supposed to happen in 2.5.1.
