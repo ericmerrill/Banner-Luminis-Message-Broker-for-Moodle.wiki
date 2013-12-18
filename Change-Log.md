@@ -1,11 +1,11 @@
 View [Github Commits](https://github.com/merrill-oakland/Banner-Luminis-Message-Broker-for-Moodle/commits/Release) to see more detailed information.
 
 ### Release 2.6.1
-*Replace all instances of mark_context_dirty.
-*Replace access to modinfo with course_modinfo for Moodle 2.6 and above.
+* Replace all instances of mark_context_dirty.
+* Replace access to modinfo with course_modinfo for Moodle 2.6 and above.
 
 ### Release 2.6.0
-*Converting all get_context_instance() to context_xxx::instance().
+* Converting all get_context_instance() to context_xxx::instance().
 
 ### Release 2.5.3
 * Fix problem where categories were always created hidden with some settings. CONTRIB-4728.
