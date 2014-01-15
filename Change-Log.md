@@ -1,5 +1,10 @@
 View [Github Commits](https://github.com/merrill-oakland/Banner-Luminis-Message-Broker-for-Moodle/commits/Release) to see more detailed information.
 
+### Release 2.6.2
+* Fix problem where users were not dropped from crosslists during an extract processing.
+* Improve performance in extract drops by using a recordset.
+* Define xmlcache variable.
+
 ### Release 2.6.1
 * Replace all instances of mark_context_dirty.
 * Replace access to modinfo with course_modinfo for Moodle 2.6 and above.
