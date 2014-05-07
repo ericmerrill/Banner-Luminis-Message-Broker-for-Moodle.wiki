@@ -1,5 +1,8 @@
 View [Github Commits](https://github.com/merrill-oakland/Banner-Luminis-Message-Broker-for-Moodle/commits/Release) to see more detailed information.
 
+### Release 2.7.0
+* Fix LMB down notification emails.
+
 ### Release 2.6.2
 * Fix problem where users were not dropped from crosslists during an extract processing.
 * Improve performance in extract drops by using a recordset.
