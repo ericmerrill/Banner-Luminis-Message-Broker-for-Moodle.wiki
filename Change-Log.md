@@ -1,5 +1,10 @@
 View [Github Commits](https://github.com/merrill-oakland/Banner-Luminis-Message-Broker-for-Moodle/commits/Release) to see more detailed information.
 
+### Release 2.7.1
+* Get the term code from the XLS code if possible.
+* Prevent course names longer than 255 characters.
+* Moving minimum Moodle version to 2.4.
+
 ### Release 2.7.0
 * Fix LMB down notification emails.
 
