@@ -7,10 +7,10 @@ View [Github Commits](https://github.com/merrill-oakland/Banner-Luminis-Message-
 * Added live import URL to the Live Import settings area.
 * Number of strings updated, some settings renamed.
 * Bug Fixes:
-** Fixed bug that would cause user addresses to be overwritten.
-** Fixed fatal DB error when phone, address, or city options are enabled in some cases.
-** Fixed false username collisions when username capitalization does not match.
-** Improved failure HTTP codes for live connections
+    * Fixed bug that would cause user addresses to be overwritten.
+    * Fixed fatal DB error when phone, address, or city options are enabled in some cases.
+    * Fixed false username collisions when username capitalization does not match.
+    * Improved failure HTTP codes for live connections
 
 ### Release 2.7.1
 * Get the term code from the XLS code if possible.
