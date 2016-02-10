@@ -1,5 +1,16 @@
 View [Github Commits](https://github.com/merrill-oakland/Banner-Luminis-Message-Broker-for-Moodle/commits/Release) to see more detailed information.
 
+### Release 3.0.0
+* Change default for "Use Moodle default course settings" to true.
+* Improve handling of Moodle default course settings.
+* Fix bug with missing/deleted categories.
+* Use the Moodle delete_user library function.
+* Only show enabled auth plugins on the settings page.
+* Add option to record SCT ID to the database. For upcoming grade exchange work.
+* Fix a bug that was causing unneeded database updates.
+* Add defaults for settings missing them (Thanks to Charles Fulton).
+* Moodle minimum version move to 2.6.0.
+
 ### Release 2.9.0
 * Added option to filter live connections by hostnames and IP addresses.
 * Added options to whitelist or blacklist courses and enrollments by term.
