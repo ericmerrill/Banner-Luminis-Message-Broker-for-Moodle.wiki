@@ -1,5 +1,8 @@
 View [Github Commits](https://github.com/merrill-oakland/Banner-Luminis-Message-Broker-for-Moodle/commits/Release) to see more detailed information.
 
+### Release 3.0.1
+* Fix typo in setting up course default settings. Thanks to Michael Spall.
+
 ### Release 3.0.0
 * Change default for "Use Moodle default course settings" to true.
 * Improve handling of Moodle default course settings.
