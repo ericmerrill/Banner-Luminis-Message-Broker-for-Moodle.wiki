@@ -1,5 +1,11 @@
 View [Github Commits](https://github.com/merrill-oakland/Banner-Luminis-Message-Broker-for-Moodle/commits/Release) to see more detailed information.
 
+### Release 3.1.0/3.3.0
+* Add support for course end dates, and a tool to backfill course end dates for a term. (*3.3.0 only*)
+* Fix error on enrollment methods page due to missing can_hide_show_instance().
+* Change instance_deleteable() to can_delete_instance().
+* Fix error in ignore domain case setting. Thanks to Charles Fulton.
+
 ### Release 3.0.1
 * Fix typo in setting up course default settings. Thanks to Michael Spall.
 
