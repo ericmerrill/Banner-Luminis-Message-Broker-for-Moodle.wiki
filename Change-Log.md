@@ -1,5 +1,8 @@
 View [Github Commits](https://github.com/merrill-oakland/Banner-Luminis-Message-Broker-for-Moodle/commits/Release) to see more detailed information.
 
+### Release 3.3.1
+* Improve handling of start and end times for crosslisted courses. Thanks to Charles Fulton.
+
 ### Release 3.1.0/3.3.0
 * Add support for course end dates, and a tool to backfill course end dates for a term. (*3.3.0 only*)
 * Fix error on enrollment methods page due to missing can_hide_show_instance().
